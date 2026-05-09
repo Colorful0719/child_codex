@@ -1,0 +1,9 @@
+{
+  "name": "kindergarten-health-picture-survey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "幼兒健康圖像式語音問卷與作答後台",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

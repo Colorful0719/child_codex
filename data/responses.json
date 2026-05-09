@@ -1,0 +1,440 @@
+{
+  "nextUserNumber": 12,
+  "sessions": [
+    {
+      "id": "KID-0001",
+      "userNumber": 1,
+      "displayName": "1",
+      "startedAt": "2026-05-09T05:44:32.459Z",
+      "completedAt": "2026-05-09T05:44:51.775Z",
+      "answers": [
+        {
+          "questionId": "h1",
+          "category": "衛生",
+          "prompt": "吃完飯後，我會...?",
+          "selected": "a",
+          "selectedLabel": "飯後刷牙",
+          "answeredAt": "2026-05-09T05:44:36.218Z"
+        },
+        {
+          "questionId": "h2",
+          "category": "衛生",
+          "prompt": "睡覺前，我會...?",
+          "selected": "a",
+          "selectedLabel": "洗澡",
+          "answeredAt": "2026-05-09T05:44:38.416Z"
+        },
+        {
+          "questionId": "h3",
+          "category": "衛生",
+          "prompt": "上廁所後，我會…?",
+          "selected": "a",
+          "selectedLabel": "上廁所後洗手",
+          "answeredAt": "2026-05-09T05:44:38.921Z"
+        },
+        {
+          "questionId": "h4",
+          "category": "衛生",
+          "prompt": "打噴嚏的時候，我會…?",
+          "selected": "a",
+          "selectedLabel": "衛生紙遮口鼻",
+          "answeredAt": "2026-05-09T05:44:39.376Z"
+        },
+        {
+          "questionId": "h5",
+          "category": "衛生",
+          "prompt": "吃飯的時候，我會用….?",
+          "selected": "a",
+          "selectedLabel": "乾淨餐具組",
+          "answeredAt": "2026-05-09T05:44:39.770Z"
+        },
+        {
+          "questionId": "h6",
+          "category": "衛生",
+          "prompt": "我會讓我的指甲保持…?",
+          "selected": "a",
+          "selectedLabel": "剪齊短指甲",
+          "answeredAt": "2026-05-09T05:44:40.126Z"
+        },
+        {
+          "questionId": "e1",
+          "category": "運動",
+          "prompt": "我想讓身體更健康，我會⋯？",
+          "selected": "b",
+          "selectedLabel": "看電視",
+          "answeredAt": "2026-05-09T05:44:40.468Z"
+        },
+        {
+          "questionId": "e2",
+          "category": "運動",
+          "prompt": "我想讓身體更有力氣，我會⋯？",
+          "selected": "b",
+          "selectedLabel": "看書",
+          "answeredAt": "2026-05-09T05:44:40.784Z"
+        },
+        {
+          "questionId": "e3",
+          "category": "運動",
+          "prompt": "我想讓身體更健康，我會⋯？",
+          "selected": "b",
+          "selectedLabel": "玩電腦",
+          "answeredAt": "2026-05-09T05:44:41.057Z"
+        },
+        {
+          "questionId": "e4",
+          "category": "運動",
+          "prompt": "我想讓身體更強壯，我會⋯？",
+          "selected": "b",
+          "selectedLabel": "滑平板",
+          "answeredAt": "2026-05-09T05:44:41.364Z"
+        },
+        {
+          "questionId": "e5",
+          "category": "運動",
+          "prompt": "我想讓身體更有力量，我會⋯？",
+          "selected": "b",
+          "selectedLabel": "玩電動",
+          "answeredAt": "2026-05-09T05:44:41.666Z"
+        },
+        {
+          "questionId": "e6",
+          "category": "運動",
+          "prompt": "我想讓身體更有力氣，我會⋯？",
+          "selected": "b",
+          "selectedLabel": "玩樂高",
+          "answeredAt": "2026-05-09T05:44:41.976Z"
+        },
+        {
+          "questionId": "n1",
+          "category": "營養",
+          "prompt": "哪種食物對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "糖果",
+          "answeredAt": "2026-05-09T05:44:42.309Z"
+        },
+        {
+          "questionId": "n2",
+          "category": "營養",
+          "prompt": "哪種食物對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "洋芋片",
+          "answeredAt": "2026-05-09T05:44:42.610Z"
+        },
+        {
+          "questionId": "n3",
+          "category": "營養",
+          "prompt": "哪種點心對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "焦糖布丁",
+          "answeredAt": "2026-05-09T05:44:42.928Z"
+        },
+        {
+          "questionId": "n4",
+          "category": "營養",
+          "prompt": "哪種早餐對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "巧克力厚片",
+          "answeredAt": "2026-05-09T05:44:43.238Z"
+        },
+        {
+          "questionId": "n5",
+          "category": "營養",
+          "prompt": "哪種飲料對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "珍珠奶茶",
+          "answeredAt": "2026-05-09T05:44:43.524Z"
+        },
+        {
+          "questionId": "n6",
+          "category": "營養",
+          "prompt": "哪種食物對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "小熊軟糖",
+          "answeredAt": "2026-05-09T05:44:43.858Z"
+        },
+        {
+          "questionId": "n7",
+          "category": "營養",
+          "prompt": "哪種食物對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "炸薯條",
+          "answeredAt": "2026-05-09T05:44:44.120Z"
+        },
+        {
+          "questionId": "n8",
+          "category": "營養",
+          "prompt": "哪種飲料對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "汽水",
+          "answeredAt": "2026-05-09T05:44:44.422Z"
+        },
+        {
+          "questionId": "n9",
+          "category": "營養",
+          "prompt": "哪種點心對身體好呢？",
+          "selected": "b",
+          "selectedLabel": "蛋糕",
+          "answeredAt": "2026-05-09T05:44:44.691Z"
+        },
+        {
+          "questionId": "v1",
+          "category": "視力",
+          "prompt": "想讓眼睛休息的時候，我可以⋯？",
+          "selected": "a",
+          "selectedLabel": "眼睛看遠方",
+          "answeredAt": "2026-05-09T05:44:45.243Z"
+        },
+        {
+          "questionId": "v2",
+          "category": "視力",
+          "prompt": "看平板時，我的眼睛要⋯？",
+          "selected": "a",
+          "selectedLabel": "和平板保持距離",
+          "answeredAt": "2026-05-09T05:44:45.529Z"
+        },
+        {
+          "questionId": "v3",
+          "category": "視力",
+          "prompt": "眼睛看不清楚，我要⋯？",
+          "selected": "a",
+          "selectedLabel": "去看醫生",
+          "answeredAt": "2026-05-09T05:44:45.800Z"
+        },
+        {
+          "questionId": "v4",
+          "category": "視力",
+          "prompt": "看電視的時候，我要坐在⋯？",
+          "selected": "a",
+          "selectedLabel": "在沙發上",
+          "answeredAt": "2026-05-09T05:44:46.070Z"
+        },
+        {
+          "questionId": "v5",
+          "category": "視力",
+          "prompt": "想照顧眼睛，我會吃⋯？",
+          "selected": "a",
+          "selectedLabel": "彩色蔬菜",
+          "answeredAt": "2026-05-09T05:44:46.372Z"
+        },
+        {
+          "questionId": "v6",
+          "category": "視力",
+          "prompt": "看手機時，我會在⋯？",
+          "selected": "a",
+          "selectedLabel": "亮亮的地方",
+          "answeredAt": "2026-05-09T05:44:46.666Z"
+        },
+        {
+          "questionId": "s1",
+          "category": "安全",
+          "prompt": "盪鞦韆時，我要⋯？",
+          "selected": "a",
+          "selectedLabel": "坐著",
+          "answeredAt": "2026-05-09T05:44:46.939Z"
+        },
+        {
+          "questionId": "s2",
+          "category": "安全",
+          "prompt": "玩球時，我會選擇在⋯？",
+          "selected": "a",
+          "selectedLabel": "在公園玩球",
+          "answeredAt": "2026-05-09T05:44:47.489Z"
+        },
+        {
+          "questionId": "s3",
+          "category": "安全",
+          "prompt": "想玩玩具時，我會玩⋯？",
+          "selected": "b",
+          "selectedLabel": "玩扮家家酒",
+          "answeredAt": "2026-05-09T05:44:47.782Z"
+        },
+        {
+          "questionId": "s4",
+          "category": "安全",
+          "prompt": "在家裡想找事情做的時候，我會…？",
+          "selected": "b",
+          "selectedLabel": "看書",
+          "answeredAt": "2026-05-09T05:44:48.060Z"
+        },
+        {
+          "questionId": "s5",
+          "category": "安全",
+          "prompt": "準備要過馬路的時候，我會…？",
+          "selected": "b",
+          "selectedLabel": "自己衝過去",
+          "answeredAt": "2026-05-09T05:44:48.338Z"
+        },
+        {
+          "questionId": "s6",
+          "category": "安全",
+          "prompt": "當我騎腳踏車的時候，我會…？",
+          "selected": "b",
+          "selectedLabel": "放手騎車",
+          "answeredAt": "2026-05-09T05:44:48.633Z"
+        },
+        {
+          "questionId": "s7",
+          "category": "安全",
+          "prompt": "過馬路要看交通號誌，我會…？",
+          "selected": "b",
+          "selectedLabel": "紅燈亮時走",
+          "answeredAt": "2026-05-09T05:44:48.890Z"
+        },
+        {
+          "questionId": "s8",
+          "category": "安全",
+          "prompt": "玩水時，我會⋯？",
+          "selected": "b",
+          "selectedLabel": "自己去玩",
+          "answeredAt": "2026-05-09T05:44:49.198Z"
+        },
+        {
+          "questionId": "s9",
+          "category": "安全",
+          "prompt": "騎腳踏車運動時，我會選擇在…？",
+          "selected": "b",
+          "selectedLabel": "騎在馬路中間",
+          "answeredAt": "2026-05-09T05:44:49.508Z"
+        },
+        {
+          "questionId": "s10",
+          "category": "安全",
+          "prompt": "搭機車出門的時候，我會…？",
+          "selected": "a",
+          "selectedLabel": "戴安全帽",
+          "answeredAt": "2026-05-09T05:44:50.064Z"
+        },
+        {
+          "questionId": "s11",
+          "category": "安全",
+          "prompt": "如果看到地上有打火機，我會…？",
+          "selected": "a",
+          "selectedLabel": "玩打火機",
+          "answeredAt": "2026-05-09T05:44:50.453Z"
+        },
+        {
+          "questionId": "s12",
+          "category": "安全",
+          "prompt": "在游泳池邊玩水時，我會…？",
+          "selected": "a",
+          "selectedLabel": "慢慢走",
+          "answeredAt": "2026-05-09T05:44:50.784Z"
+        },
+        {
+          "questionId": "s13",
+          "category": "安全",
+          "prompt": "如果發現家裡失火冒煙了，我會…？",
+          "selected": "a",
+          "selectedLabel": "摀住口鼻低姿勢逃生",
+          "answeredAt": "2026-05-09T05:44:51.094Z"
+        },
+        {
+          "questionId": "s14",
+          "category": "安全",
+          "prompt": "看到顏色漂亮的小藥丸時，我會…？",
+          "selected": "a",
+          "selectedLabel": "給大人",
+          "answeredAt": "2026-05-09T05:44:51.404Z"
+        },
+        {
+          "questionId": "s15",
+          "category": "安全",
+          "prompt": "如果我不小心受傷流血了，我會…",
+          "selected": "a",
+          "selectedLabel": "受傷了找大人幫忙",
+          "answeredAt": "2026-05-09T05:44:51.768Z"
+        }
+      ]
+    },
+    {
+      "id": "KID-0010",
+      "userNumber": 10,
+      "displayName": "",
+      "startedAt": "2026-05-09T06:23:01.089Z",
+      "completedAt": null,
+      "answers": [
+        {
+          "questionId": "h1",
+          "category": "衛生",
+          "prompt": "吃完飯後，我會...?",
+          "selected": "a",
+          "selectedLabel": "飯後刷牙",
+          "answeredAt": "2026-05-09T06:23:02.668Z"
+        },
+        {
+          "questionId": "h2",
+          "category": "衛生",
+          "prompt": "睡覺前，我會...?",
+          "selected": "a",
+          "selectedLabel": "洗澡",
+          "answeredAt": "2026-05-09T06:23:04.148Z"
+        },
+        {
+          "questionId": "h3",
+          "category": "衛生",
+          "prompt": "上廁所後，我會…?",
+          "selected": "a",
+          "selectedLabel": "上廁所後洗手",
+          "answeredAt": "2026-05-09T06:23:05.550Z"
+        }
+      ]
+    },
+    {
+      "id": "KID-0011",
+      "userNumber": 11,
+      "displayName": "",
+      "startedAt": "2026-05-09T06:34:48.066Z",
+      "completedAt": null,
+      "answers": [
+        {
+          "questionId": "h1",
+          "category": "衛生",
+          "prompt": "吃完飯後，我會...?",
+          "selected": "b",
+          "selectedLabel": "吃完直接玩玩具",
+          "answeredAt": "2026-05-09T06:34:50.955Z"
+        },
+        {
+          "questionId": "h2",
+          "category": "衛生",
+          "prompt": "睡覺前，我會...?",
+          "selected": "b",
+          "selectedLabel": "髒髒的去睡覺",
+          "answeredAt": "2026-05-09T06:34:53.756Z"
+        },
+        {
+          "questionId": "h3",
+          "category": "衛生",
+          "prompt": "上廁所後，我會…?",
+          "selected": "b",
+          "selectedLabel": "直接跑走",
+          "answeredAt": "2026-05-09T06:34:56.366Z"
+        },
+        {
+          "questionId": "h4",
+          "category": "衛生",
+          "prompt": "打噴嚏的時候，我會…?",
+          "selected": "b",
+          "selectedLabel": "直接對著別人",
+          "answeredAt": "2026-05-09T06:34:59.086Z"
+        },
+        {
+          "questionId": "h5",
+          "category": "衛生",
+          "prompt": "吃飯的時候，我會用….?",
+          "selected": "b",
+          "selectedLabel": "髒髒餐具",
+          "answeredAt": "2026-05-09T06:35:01.911Z"
+        },
+        {
+          "questionId": "h6",
+          "category": "衛生",
+          "prompt": "我會讓我的指甲保持…?",
+          "selected": "b",
+          "selectedLabel": "微灰灰指甲",
+          "answeredAt": "2026-05-09T06:35:04.505Z"
+        }
+      ]
+    }
+  ]
+}
